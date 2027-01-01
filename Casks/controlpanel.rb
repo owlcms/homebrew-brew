@@ -1,15 +1,15 @@
 cask "controlpanel" do
-  version "4.0.3"
+  version "4.0.4"
 
   on_arm do
-    sha256 "2641661beda11da765e92c1a272469cd06e6f864397949c11d6aa36a767632f0"
+    sha256 "41cbaa6530662028b9e7bba295838c42344e0167be21f1022b73d54143cfee20"
 
     url "https://github.com/owlcms/owlcms-controlpanel/releases/download/#{version}/macOS_OWLCMS.dmg",
         verified: "github.com/owlcms/owlcms-controlpanel/"
   end
 
   on_intel do
-    sha256 "2e827ce4c14a9970a975611a3057d392fbe90c30f4e8449a423fe5139f38f7e7"
+    sha256 "47020848454382cee788e38eae1bc93c954b916b52fdced6e56cfc991e287343"
 
     url "https://github.com/owlcms/owlcms-controlpanel/releases/download/#{version}/macOS_Intel_OWLCMS.dmg",
         verified: "github.com/owlcms/owlcms-controlpanel/"
